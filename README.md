@@ -1,8 +1,10 @@
+
+
 Description
 ===========
 
 Installs god gem, sets up modular configuration directory and provides
-a defininition to monitor processes.
+a definition to monitor processes.
 
 Requirements
 ============
